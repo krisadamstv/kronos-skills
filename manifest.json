@@ -1,0 +1,38 @@
+{
+  "store": "skills.krisadamstv.com",
+  "canonical_manifest": "https://raw.githubusercontent.com/krisadamstv/kronos-skills/main/manifest.json",
+  "release_tag": "v1.0.0",
+  "commit_sha": "66442f8",
+  "workflow_run": "manual \u2014 computed on kronoswater during initial setup",
+  "generated_at": "2026-05-11T17:43:34.784187+00:00",
+  "trust_note": "These hashes were computed on kronoswater during the initial v1.0.0 release and committed to this repo. Subsequent releases will use the GitHub Actions workflow in .github/workflows/release.yml to recompute hashes automatically on each tag push. To verify a file from skills.krisadamstv.com, download it and compare its SHA256 against the hash listed here. If they differ, the server copy has been modified since the last release \u2014 do not run it.",
+  "verify_instructions": {
+    "bash": "sha256sum <file>",
+    "macos": "shasum -a 256 <file>",
+    "powershell": "Get-FileHash <file> -Algorithm SHA256 | Select-Object Hash",
+    "python": "import hashlib; print(hashlib.sha256(open('<file>','rb').read()).hexdigest())"
+  },
+  "skills": {
+    "BUG_TRIAGE_DUPE_DETECT": {
+      "version": "1.0.0",
+      "scripts": {
+        "dupe_detect.py": {
+          "sha256": "a260005484fb08b67fcf775026aa37481a0640be7ef09385f3d21a4b15358afd",
+          "size_bytes": 9404,
+          "server_url": "https://skills.krisadamstv.com/BUG_TRIAGE_DUPE_DETECT/scripts/dupe_detect.py"
+        },
+        "prompt.md": {
+          "sha256": "d39b29485a66472fdcab599f377c991efd976fae28a9ed75b57c321dbfcb9eea",
+          "size_bytes": 6051,
+          "server_url": "https://skills.krisadamstv.com/BUG_TRIAGE_DUPE_DETECT/prompt.md"
+        },
+        "requirements.txt": {
+          "sha256": "529023f0d93a11de8461b65d0aa30fd8b0682186e8ca6731729ca7d1cfba9146",
+          "size_bytes": 28,
+          "server_url": "https://skills.krisadamstv.com/BUG_TRIAGE_DUPE_DETECT/requirements.txt"
+        }
+      },
+      "server_base": "https://skills.krisadamstv.com/BUG_TRIAGE_DUPE_DETECT"
+    }
+  }
+}
